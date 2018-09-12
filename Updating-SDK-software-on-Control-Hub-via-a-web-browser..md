@@ -10,7 +10,7 @@ To update the SDK software on a Control Hub without Android Studio or adb follow
 
 ![](https://github.com/cmacfarl/ftc_app/blob/master/doc/media/ManagePage.PNG)
 
-5. Under "Robot Controller Update & Reboot" click Select App and navigate to the FtcRobotController-releases.apk file you downloaded in step 1.
+5. Under "Update Robot Controller App & Reboot" click Select App and navigate to the FtcRobotController-releases.apk file you downloaded in step 1.
 
 6. Click "Update & Reboot" and wait for your Control Hub to finish the install and reboot.
 
