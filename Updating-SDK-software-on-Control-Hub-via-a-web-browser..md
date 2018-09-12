@@ -2,7 +2,7 @@ To update the SDK software on a Control Hub without Android Studio or adb follow
 
 1. Acquire the 4.0 or later robot controller apk, FtcRobotController-release.apk, from [here](https://github.com/ftctechnh/ftc_app/releases)
 
-2. Apply power to the Control Hub, wait for it's LED to enter a steady short blue, long green, blink pattern indicating that it is finished booting, and then connect to the SSID Access Point it is broadcasting from your computer.  The SSID should be printed on a sticker on the bottom of the Control Hub.  If it is not, the SSID should be named FTC-something.
+2. Apply power to the Control Hub, wait for it's LED to enter a steady short blue, long green, blink pattern indicating that it is finished booting, and then connect to the SSID Access Point it is broadcasting as you would connect to any wifi network.  The SSID should be printed on a sticker on the bottom of the Control Hub.  If it is not, the SSID should be named FTC-something.
 
 3. Point your browser at http://192.168.43.1:8080.  That should bring up the Program and Manage page on the Control Hub.
 
